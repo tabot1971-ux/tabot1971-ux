@@ -37,7 +37,6 @@
 
 - 🌐 [Портфолио](https://tabot1971-ux.github.io/portfolio/)
 - 💬 [Telegram](https://t.me/Tatiana_Botova)
-- ✉️ [tabot1971@gmail.com](mailto:tabot1971@gmail.com)
 
 ---
 
